@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tab Saver</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Tab Saver</h1>
+  <button id="collectTabs">Collect Tabs</button>
+  <div id="folderSection" style="display: none;">
+    <h2>Save to Folder</h2>
+    <select id="folderList"></select>
+    <button id="newFolder">New Folder</button>
+    <div id="newFolderForm" style="display: none;">
+      <input type="text" id="folderName" placeholder="Folder name">
+      <button id="createFolder">Create</button>
+    </div>
+    <div id="actionButtons" style="display: none;">
+      <button id="saveToBookmarks">Save to Bookmarks</button>
+      <button id="exportHTML">Export as HTML</button>
+      <button id="doBoth">Do Both</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
