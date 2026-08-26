@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Tab Saver Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Tab Saver Configuration</h1>
+    <p class="subtitle">Settings saved here sync across all your logged-in Chromium browsers.</p>
+    
+    <div class="card">
+      <label for="exclusions">Domain Exclusion Filter</label>
+      <p class="field-desc">Enter domains you want to skip entirely (one per line). Subdomains match automatically.</p>
+      <textarea id="exclusions" rows="6" placeholder="example.com&#10;localhost&#10;internal-tool.net"></textarea>
+    </div>
+
+    <div class="footer-actions">
+      <button id="saveBtn">Save Settings</button>
+      <div id="status"></div>
+    </div>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>

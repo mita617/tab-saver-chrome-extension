@@ -1,26 +1,38 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <meta charset="utf-8">
   <title>Tab Saver</title>
   <link rel="stylesheet" href="popup.css">
 </head>
 <body>
-  <h1>Tab Saver</h1>
-  <button id="collectTabs">Collect Tabs</button>
+  <div class="header-container">
+    <h1>Tab Saver</h1>
+    <a href="#" id="openOptions" title="Open Settings">⚙️</a>
+  </div>
+  
+  <button id="collectTabs" class="main-btn">Collect Window Tabs</button>
+  
   <div id="folderSection" style="display: none;">
-    <h2>Save to Folder</h2>
-    <select id="folderList"></select>
-    <button id="newFolder">New Folder</button>
-    <div id="newFolderForm" style="display: none;">
-      <input type="text" id="folderName" placeholder="Folder name">
+    <h2>Choose Action Location</h2>
+    <div class="row">
+      <select id="folderList"></select>
+      <button id="newFolder">New Folder</button>
+    </div>
+    
+    <div id="newFolderForm" style="display: none;" class="row">
+      <input type="text" id="folderName" placeholder="Enter folder name">
       <button id="createFolder">Create</button>
     </div>
-    <div id="actionButtons" style="display: none;">
+    
+    <div id="actionButtons" style="display: none;" class="actions-grid">
       <button id="saveToBookmarks">Save to Bookmarks</button>
-      <button id="exportHTML">Export as HTML</button>
-      <button id="doBoth">Do Both</button>
+      <button id="exportHTML">Export HTML File</button>
+      <button id="doBoth">Execute Both Actions</button>
     </div>
   </div>
+  
+  <div id="statusMessage" class="status-box"></div>
   <script src="popup.js"></script>
 </body>
 </html>

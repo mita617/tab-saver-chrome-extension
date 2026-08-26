@@ -1,0 +1,51 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  width: 320px;
+  padding: 14px;
+  margin: 0;
+  background-color: #f9f9f9;
+  box-sizing: border-box;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+h1 { font-size: 18px; margin: 0; color: #222; }
+#openOptions {
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+#openOptions:hover {
+  transform: rotate(45deg);
+}
+h2 { font-size: 13px; margin: 14px 0 6px 0; color: #555; text-transform: uppercase; letter-spacing: 0.5px; }
+.main-btn {
+  width: 100%; padding: 10px; background-color: #0066cc; color: white;
+  border: none; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 14px;
+}
+.main-btn:hover { background-color: #0052a3; }
+.row { display: flex; gap: 8px; margin-bottom: 10px; width: 100%; }
+select, input[type="text"] {
+  flex-grow: 1; padding: 6px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;
+}
+#newFolder { background-color: #e0e0e0; color: #333; border: 1px solid #ccc; border-radius: 4px; cursor: pointer; padding: 0 10px; }
+#createFolder { background-color: #28a745; color: white; border: none; border-radius: 4px; padding: 0 12px; cursor: pointer; }
+.actions-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 12px; }
+.actions-grid button {
+  padding: 8px; font-weight: 500; border-radius: 4px; cursor: pointer; border: 1px solid transparent;
+}
+#saveToBookmarks { background-color: #fff; border-color: #0066cc; color: #0066cc; }
+#saveToBookmarks:hover { background-color: #f0f7ff; }
+#exportHTML { background-color: #fff; border-color: #28a745; color: #28a745; }
+#exportHTML:hover { background-color: #f4fbf6; }
+#doBoth { background-color: #17a2b8; color: white; border: none; }
+#doBoth:hover { background-color: #138496; }
+.status-box {
+  margin-top: 12px; padding: 8px; border-radius: 4px; font-size: 12px; text-align: center; display: none;
+}
+.success { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+.error { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
